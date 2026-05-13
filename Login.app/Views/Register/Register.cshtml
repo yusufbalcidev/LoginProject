@@ -1,0 +1,24 @@
+﻿<h2>Kayıt Ol</h2>
+
+
+<form method="post" action="/register/Register">
+
+    <label>Kullanıcı Adı:</label><br>
+    <input type="text" name="username" placeholder="Kullanıcı adınızı belirleyin" required />
+    <br><br>
+
+    <label>Telefon Numarası:</label><br>
+    <input type="text" name="phone" placeholder="Telefon numaranızı girin" required />
+    <br><br>
+
+    <label>Şifre:</label><br>
+    <input type="password" name="password" placeholder="Şifrenizi belirleyin" required />
+    <br><br>
+
+    <button type="submit">Kayıt Ol</button>
+
+</form>
+
+<p><b>@ViewBag.Message</b></p>
+
+<a href="/Login/Index">Zaten hesabın var mı Giriş Yap</a>

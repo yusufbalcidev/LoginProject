@@ -1,0 +1,32 @@
+﻿@model User
+
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <title>Login Sayfası</title>
+</head>
+<body>
+
+    <h2>Giriş Yap</h2>
+
+    <form method="post">
+        <input  asp-for="Username" type="text" placeholder="Kullanıcı Adı" required>
+        <br><br>
+
+        <input asp-for="Password" type="password" placeholder="Şifre" required>
+        <br><br>
+
+        <button  type="submit">Giriş</button>
+        
+        <button type="button" onclick="location.href='/login/ResetPassword'">
+            Password Reset
+        </button>
+        <button type="button" onclick="location.href='/register/register'">
+            Kayıt ol
+        </button>
+        <h2>@ViewBag.message</h2>
+    </form>
+
+</body>
+</html>
