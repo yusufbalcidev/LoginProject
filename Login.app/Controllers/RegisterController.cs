@@ -23,7 +23,6 @@ namespace Login.app.Controllers
         [HttpPost]
         public IActionResult Register(string username, string phone, string password)
         {
-          
             var existingUser = _context.Users.FirstOrDefault(x => x.Username == username);
 
             if (existingUser != null)
@@ -36,7 +35,8 @@ namespace Login.app.Controllers
             {
                 Username = username,
                 Phone = phone,
-                Password = password
+                Password = password,
+                Role = "User"
             };
 
             _context.Users.Add(newUser);

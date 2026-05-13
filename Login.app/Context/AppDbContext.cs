@@ -10,12 +10,12 @@ namespace Login.app.Context
             protected override void OnConfiguring(DbContextOptionsBuilder optionsBuilder)
             {
                 optionsBuilder.UseSqlServer(
-                    "Server=DESKTOP-IOSDCH4\\MSSQL;Database=LoginDb;Trusted_Connection=True;TrustServerCertificate=True");
+                    "Server=.\\SQLEXPRESS;Database=LoginDb;Trusted_Connection=True;TrustServerCertificate=True");
             }
 
             // Tablo
             public DbSet<User> Users { get; set; }
-            public DbSet<Role> Roles { get; set; }
+            public DbSet<Register> registers { get; set; }
         
 
     }
